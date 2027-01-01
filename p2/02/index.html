@@ -1,0 +1,291 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>星星口袋保卫战 · 二年级第 2 堂 | 小作家教室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 10%,#245864,#0b2536 65%,#071627);font:700 18px/1.45 "PingFang SC","Microsoft YaHei",sans-serif;color:#fff9df}button,input{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .18s,filter .18s}button:active{transform:translateY(3px)}button:focus-visible{outline:4px solid #f69a39;outline-offset:3px}button:disabled{cursor:default}button:hover:not(:disabled){filter:brightness(1.08)}[hidden]{display:none!important}main{width:min(1060px,96vw);margin:10px auto 20px}header,.brand,.tools,.line,.row,.steps,.teacher,.meter{display:flex;align-items:center}header,.line{justify-content:space-between;gap:8px}header{padding:2px 5px 14px}.brand,.teacher,.tools{gap:10px}.brand img,.teacher img{border-radius:50%;width:50px;height:50px;object-fit:cover;background:white;border:2px solid #ffebad}.teacher img{width:43px;height:43px}.brand{font-size:20px;letter-spacing:1px}small{display:block;font-size:12px;color:#a5d6d8;letter-spacing:1px}header button,#pause{font-size:15px;padding:8px 14px;background:#153447;border:1px solid #518288;border-radius:24px}#pause{color:#fff}#frame{overflow:hidden;border:3px solid #f6d993;border-radius:30px;box-shadow:0 7px #a26532,0 22px 48px #0006;background:#12334a;position:relative}
+.scene{position:relative;aspect-ratio:2;isolation:isolate;overflow:hidden;background:#7ccdc9 url(../assets/216475698da51a736fc73c9b.png) center/100% 100% no-repeat}.veil{position:absolute;inset:0;background:linear-gradient(0deg,#0e2946f5,#132e4a88 25%,transparent 53%)}.headline{position:absolute;bottom:6%;left:5%;z-index:2}.label{display:inline-block;background:#124f54;color:#fff6d6;font-size:15px;padding:6px 16px;letter-spacing:2px;border-radius:40px;border:1px solid #91e8cc}h1{margin:6px 0 11px;line-height:1.14;font-size:clamp(42px,7.6vw,88px);letter-spacing:2px;font-weight:1000;color:#fff8d5;text-shadow:0 5px #813819,0 8px #122342,3px 0 #132640,-3px 0 #132640}h1 em{color:#ffdb50;font-style:normal}.story{margin:0;color:white;text-shadow:0 2px 3px #001e35;font-size:clamp(16px,1.9vw,21px)}.intro{padding:20px 4% 23px;background:linear-gradient(160deg,#1a4051,#102c43)}.steps{gap:10px;justify-content:space-between;flex:1}.steps b{display:grid;place-items:center;gap:5px;font-size:15px;white-space:nowrap}.steps i{display:grid;place-items:center;color:#a1e7e0;background:#0b2c43;border:2px solid #4a9099;border-radius:50%;width:37px;height:37px;font:900 19px Georgia}.steps b:first-child i{color:#18394a;background:#ffdc64;border-color:#fff3b0}.steps:has(b) {max-width:570px}.steps span{flex:1;border-top:2px dashed #549196;margin-top:-25px}.primary,.answer,.soft{border-radius:18px;padding:12px 23px;font-size:21px;background:linear-gradient(#fffbed,#ffedc7);color:#133754;box-shadow:0 5px #d2a668;border:2px solid white;font-weight:900}.primary{background:linear-gradient(#fff38b,#ffc234);border-color:#fff09c;box-shadow:0 6px #c87318,0 9px 18px #03142666;color:#653108;padding:14px 32px;font-size:24px}.intro .primary{margin-left:4%}.soft{background:#245169;border-color:#417185;box-shadow:0 4px #061e35;color:white;font-size:17px}.row{gap:12px;justify-content:center;flex-wrap:wrap}footer{display:flex;justify-content:center;gap:12px;margin-top:19px;color:#bde4df;font-size:15px}footer button{text-decoration:underline;text-underline-offset:4px}
+#foe{position:absolute;left:54%;top:1%;width:16%;filter:drop-shadow(0 6px 5px #19394e45);z-index:3;pointer-events:none}#foe svg{display:block;animation:bob 3s ease-in-out infinite;overflow:visible}#foe.hero{width:26%;left:68%;top:45%;transform:rotate(-10deg)}#foe.bonk{animation:bonk .55s both}#foe.gone{animation:vanish .75s both}#foe .eyes{transform-origin:100px 89px;animation:blink 5s infinite}#foe .wing{animation:flutter .65s ease-in-out infinite alternate;transform-origin:40px 101px}
+@keyframes bob{50%{transform:translateY(-5%) rotate(4deg)}}@keyframes blink{0%,93%,98%,100%{transform:scaleY(1)}95%{transform:scaleY(.07)}}@keyframes flutter{to{transform:rotate(-20deg)}}@keyframes bonk{20%{filter:brightness(2.6);transform:scale(1.17) rotate(12deg)}52%{transform:rotate(-13deg) scale(.9)}}@keyframes vanish{to{opacity:0;transform:translateY(-95px) rotate(200deg) scale(.02)}}
+#hud{padding:12px 3%;gap:12px}.meter{flex:1;gap:4px;max-width:310px}.meter i{flex:1;height:13px;border-radius:7px;background:#c47aff;box-shadow:inset 0 3px #e4b6ff}.meter .off{background:#34526a;box-shadow:none}#clock{color:#ffda60;font-variant-numeric:tabular-nums}#play .scene{max-height:47svh;aspect-ratio:auto;height:min(46vw,510px);background-size:100% 100%}#field{position:absolute;inset:0}.spot{position:absolute;top:28%;height:71%;width:32%;border:2px dashed #ffffffa8;border-radius:28px;display:flex;justify-content:center;align-items:flex-end;padding-bottom:2%}.spot span{background:#153552ee;border:2px solid #fff;padding:5px 16px;border-radius:26px;font-size:17px}.spot:hover,.spot.mark{background:#ffd53629;border-color:#ffdf47;box-shadow:inset 0 0 20px #ffdf47}.spot.mark{border:4px solid #ffe262;cursor:default}.spot.mark span{background:#ffdd5e;color:#193a53}#deck{text-align:center;padding:14px 3% 22px;min-height:156px;background:linear-gradient(155deg,#1b4957,#112844)}h2{font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin:0 0 10px}#note{font-size:17px;margin:11px 0 0;color:#a9ecdf;min-height:25px}#note.bad{color:#ffd2a8}#note.ok{color:#ffea87}.answer{min-width:22%;padding:11px 19px}.answer.wrong{animation:shake .25s;background:#ffcfb9}.answer.right,.spot.right span{background:#a4f1b7;box-shadow:0 4px #2ca56a}.answer.used{opacity:.4;box-shadow:none}#sentence{min-height:30px;color:#ffe384;font-size:21px;margin-bottom:10px}#sentence button{font-size:14px;text-decoration:underline;margin-left:10px}#choices{row-gap:11px}#deck input{max-width:95%;background:#fff8e6;border:0;border-radius:12px;padding:10px;color:#1f3b50;min-width:48%}.spark{position:fixed;pointer-events:none;z-index:50;font-size:34px;color:#ffdb47;text-shadow:0 0 9px #fe6b1e,0 0 3px white;line-height:1}#end{text-align:center;padding:25px 5%;background:radial-gradient(ellipse at center top,#2c7171,#112841)}#end h2{font-size:32px;color:#ffe782}#post{background:#fff7df;color:#173953;border-radius:19px;padding:13px 13px 20px;max-width:660px;margin:15px auto 24px;box-shadow:0 6px #d59855;transform:rotate(-.6deg)}#post .scene{border-radius:12px}#post p{font-size:21px;text-align:left;margin:15px 5% 0;line-height:1.65}dialog{max-width:min(94vw,440px);color:white;background:#183d51;border:3px solid #ffe68a;border-radius:24px;text-align:center;padding:28px}dialog::backdrop{background:#06182ccc;backdrop-filter:blur(4px)}dialog p{font-weight:500}dialog .primary{font-size:18px;padding:12px 18px}@keyframes shake{25%,75%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+@media(max-width:720px){main{width:96vw;margin:8px auto 12px}.brand{font-size:15px;gap:5px}.brand img,.teacher img{width:35px;height:35px}.teacher{font-size:13px;gap:4px}.teacher small,.brand small{font-size:9px;letter-spacing:0}.tools{gap:4px}header{gap:3px;padding:1px 0 9px}header button,#pause{padding:6px 9px;font-size:13px}.tools em{display:none}#frame{border-radius:21px}.intro{display:block;padding:18px 6% 24px;text-align:center}.steps{margin:auto;gap:4px}.steps i{width:29px;height:29px;font-size:16px}.steps b{font-size:13px}.intro .primary{margin:20px auto 0;width:100%;font-size:21px}#home .scene{aspect-ratio:1.04;background-size:100% auto;background-position:center top;background-color:#12314a}#home .veil{background:linear-gradient(0deg,#0f2942 46%,transparent 63%)}.headline{bottom:2%;left:5%;width:91%}.story{max-width:84%;font-size:15px}h1{font-size:clamp(39px,10.6vw,64px);margin:9px 0 12px}.label{font-size:13px;padding:4px 12px}#foe.hero{top:36%;left:66%;width:30%}#hud{gap:7px;font-size:14px}#play .scene{height:48vw;max-height:none}#foe{width:19%}.spot{border-radius:14px}.spot span{font-size:13px;padding:2px 10px}.spot.mark{border-width:2px}#deck{padding:16px 4% 22px;min-height:185px}#note{font-size:15px}.answer{font-size:18px;min-width:26%;padding:10px 12px;border-radius:13px}#choices{gap:10px}.stack .answer{width:100%;padding:8px}.soft{padding:10px 12px}#sentence{font-size:17px}#end h2{font-size:24px}#end .row{gap:7px}#end button.soft,#end button.primary{padding:10px 9px;font-size:15px}#stats{font-size:15px}#post p{font-size:18px}#end .primary{font-size:18px;padding:10px 20px}footer{font-size:14px}#deck input{width:100%}}
+@media(max-width:370px){.teacher div{display:none}#home .scene{aspect-ratio:.95}.headline{bottom:3%}h1{font-size:36px}.story{max-width:98%}}
+@media(min-width:721px) and (max-height:790px){main{width:min(95vw,113svh)}.primary{font-size:20px}.intro{padding:15px 3% 20px}#play .scene{height:45svh}#deck{min-height:145px}h1{font-size:63px}.answer{font-size:18px;padding:9px 16px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+header .teacher{border:0;padding:0 12px 0 0;background:#10344bd9;border-radius:80px;gap:10px;text-align:left;box-shadow:0 0 0 1px #5d8c98}
+.teacher .portrait{display:block;position:relative;border-radius:50%;width:94px;height:94px;overflow:hidden;border:3px solid #ffe69b;flex:none;background:#ffe5ab}
+.teacher .portrait img{position:absolute;width:271%;height:auto;left:-76%;top:-2%;max-width:none;border:none;border-radius:0}
+.teacher strong{font-size:18px}.teacher small{color:#ffdc76;font-size:14px;letter-spacing:0}.teacher.talking .portrait{box-shadow:0 0 0 5px #7affe69c,0 0 24px #65dace}
+@media(min-width:721px) and (max-height:875px){main{width:min(96vw,109svh)}.teacher .portrait{width:82px;height:82px}header{padding-bottom:10px}.headline h1{font-size:clamp(50px,8svh,70px)}}
+@media(max-width:720px){header{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:5px}.brand{grid-row:1;grid-column:1}.tools{grid-row:2;grid-column:1}header .teacher{grid-row:1/3;grid-column:2;gap:6px;padding-right:8px}.teacher .portrait{height:76px;width:76px}.teacher div{display:block}.teacher strong{font-size:15px}.teacher small{font-size:12px}.tools button{padding:5px 10px}}
+@media(max-width:360px){.teacher .portrait{height:63px;width:63px}.teacher strong{font-size:13px}.tools button{font-size:12px;padding:5px 7px}}
+#gem{color:#ffea90;font-size:20px;margin:4px 0 8px}#spell{color:#ffe98c}#stats{font-size:16px}footer{flex-wrap:wrap}#teacher.talking small{color:#a1ffce}#arena.boss #foe svg{filter:drop-shadow(0 0 8px #ff7453)}#arena.boss #foe{width:21%;left:52%;top:-2%}#arena.boss:before{content:'大魔王';position:absolute;top:5%;left:4%;padding:3px 14px;background:#62255a;border:2px solid #ffc58d;border-radius:20px;color:#fff9cb;font-size:15px}
+@media(max-width:420px){footer{gap:8px;font-size:13px}#arena.boss:before{font-size:13px;padding:2px 8px}}
+body{background:radial-gradient(ellipse at 45% 10%,#145561,#0e2342 65%,#10132d)}
+#frame{border-color:#ffdc7b}.intro{background:linear-gradient(120deg,#102641,#145865)}
+#foe.hero{left:28%;top:5%;width:20%;transform:rotate(8deg)}#foe{left:8%;top:4%;width:17%}
+#poster .veil{background:linear-gradient(90deg,#0b203ca6,transparent 58%),linear-gradient(0deg,#081a37af,transparent 60%)}
+#poster h1{font-size:clamp(48px,min(6vw,8vh),74px);line-height:1.07;color:#ffdf58;margin:10px 0 14px}
+#poster h1 em{color:#fff6d4}#poster .label{border-color:#ffdc7b;background:#113247}
+#poster .headline{bottom:8%}.story{font-size:clamp(16px,1.7vw,21px)}
+#arena.boss #foe{left:11%;top:10%}#arena.boss:before{left:28%;top:12%}
+.shower{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.shower i{position:absolute;top:-15%;width:2px;height:8%;border-radius:50%;background:linear-gradient(transparent,#c6faff9c);animation:rainfall 1.6s linear infinite}
+@keyframes rainfall{from{transform:translate(0,0) rotate(12deg)}to{transform:translate(-6vw,1500%) rotate(12deg)}}
+#field{z-index:2}.target{position:absolute;transform:translate(-50%,-50%);width:13%;aspect-ratio:1;border:3px dashed #fffada;border-radius:50%;box-shadow:0 0 14px #ffe674,inset 0 0 18px #fff4b4;background:#fff2bf12;min-width:44px;animation:glow 1.75s ease-in-out infinite alternate}.target:active{transform:translate(-50%,-50%) scale(.95)}.target.wrong{border-color:#ff7158}.target.right{border-color:#63ffca;background:#37f99833}
+@keyframes glow{to{box-shadow:0 0 18px #ffb834,inset 0 0 24px #fff6ce}}
+#arena.lanes #field,#arena.falls #field{background:linear-gradient(180deg,#081b3d44,#0d3456dc);touch-action:none;overflow:hidden}
+#arena.lanes #foe,#arena.falls #foe{width:14%;left:43%;top:1%}
+.lane{width:33.33%;position:absolute;bottom:0;height:70%;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;border-right:1px dashed #c9f9ff9c;padding-bottom:1.8%;font-size:clamp(14px,1.9vw,22px);color:#fff}
+.lane span{font-size:clamp(34px,6.5vw,80px);line-height:1.15;filter:drop-shadow(0 4px 5px #002533)}
+.lane.sel{background:linear-gradient(transparent,#86fff250);box-shadow:inset 0 -6px #ffeb7d}
+#parasol{width:25%;position:absolute;top:29%;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 4px 5px #1c2840aa);transition:left .18s ease-out}
+.fall{position:absolute;top:31%;width:25%;height:49%;display:grid;place-items:center;isolation:isolate;animation:floatDown 3.2s ease-in-out infinite alternate;color:#0e3754;font-size:clamp(20px,3.5vw,38px);font-weight:900;text-shadow:0 1px white}
+.fall:before{content:'';position:absolute;width:min(18vw,17svh);aspect-ratio:1;z-index:-1;border-radius:0 60% 56% 60%;background:radial-gradient(circle at 28% 68%,white 4%,#c2fbff 18%,#68d6fa 70%,#328fce);border:3px solid #ebffff;transform:rotate(45deg);box-shadow:0 6px 15px #00548688}
+.fall.right:before{background:#aaff88}.fall.wrong:before{background:#ffaf93}
+@keyframes floatDown{from{transform:translateY(-10%)}to{transform:translateY(28%)}}
+#field.frozen *{animation-play-state:paused}.line .primary{white-space:nowrap}
+#choices .move{padding:10px 19px;font-size:24px}.answer.win{background:#ffdf70}.stack .answer{font-size:clamp(17px,1.8vw,22px)}
+#post p{white-space:pre-line}#writing{margin-top:12px}#deck{min-height:175px}
+#play .scene{height:auto;max-height:none;aspect-ratio:2}
+@media(min-width:721px) and (max-height:910px){main:has(#play:not([hidden])){width:min(96vw,103svh)}#deck{padding:10px 2.5% 17px;min-height:136px}.stack .answer{padding:8px 13px}#hud{padding:8px 3%}#choices{gap:8px}#note{margin:10px 0 0}#sentence{font-size:18px}#ask{font-size:22px}#poster .headline{bottom:5%}}
+@media(max-width:720px){#poster .veil{background:linear-gradient(0deg,#0d2848 46%,transparent 64%)}#foe.hero{left:5%;top:4%;width:28%}#poster .headline{bottom:2%;width:94%}#poster h1{font-size:clamp(30px,8.3vw,55px);margin:8px 0 10px}.story{font-size:15px;max-width:100%}#poster .label{font-size:12px}#play .scene{height:auto}#deck{min-height:173px}.steps b{font-size:12px}.lane{padding-bottom:2%}.fall:before{width:17vw}#choices .move{padding:7px 15px}#choices .win{padding:10px 14px}.stack .answer{font-size:17px}#arena.boss:before{left:5%;top:60%}#arena.boss #foe{width:26%;left:5%}#field .lane span{font-size:10vw}}
+@media(max-width:360px){#poster h1{font-size:27px}.story{font-size:14px}.label{letter-spacing:1px}.steps{gap:2px}#choices .move{padding:6px 11px}.lane{font-size:13px}}
+#hp{gap:3px;justify-content:center;max-width:255px}#hp i{display:grid;place-items:center;background:none;box-shadow:none;font-size:clamp(18px,3vw,29px);font-style:normal;line-height:1;height:auto;color:#8bb2cb}
+#hp .lit{color:#ffde4e;text-shadow:0 0 11px #ffac35;animation:lightup .48s ease-out}@keyframes lightup{from{transform:scale(.65) rotate(-18deg)}65%{transform:scale(1.45) rotate(10deg)}to{transform:scale(1)}}
+@media(max-width:365px){#hp{gap:0}#hud{gap:4px;font-size:13px}}
+</style></head><body><main>
+<header><div class="brand"><img src="../assets/c8b61f916925d6a1cefbf2b4.png" alt="小作家教室徽章"><div>小作家教室<small>YOUNG WRITERS</small></div></div><div class="tools"><button id="music" aria-label="背景音乐和答题旋律">♫ 音乐</button><button id="voice" aria-label="陈老师原声">◖ 原声</button></div><button class="teacher" id="teacher" aria-label="听陈含黎老师的欢迎词"><span class="portrait"><img src="../assets/9197974a62968fe67b3ac722.jpg" alt=""></span><div><strong>陈含黎老师</strong><small id="greet">▶ 听欢迎词</small></div></button></header><nav style="display:flex;justify-content:space-between;align-items:center;padding:3px 6px 8px;font:bold 15px system-ui"><a style="color:inherit;text-decoration:underline" href="../#lesson02">‹ 全年 47 堂</a><span>第 02 堂 · 星星口袋保卫战</span></nav>
+<section id="frame">
+<div id="home"><div class="scene" id="poster"><div class="veil"></div><div class="headline"><span class="label">文字魔法学院 · 第 02 堂</span><h1>星星口袋<em>保卫战</em></h1><p class="story">雨雾怪偷走了五颗魔法星！<br>帮老师找回口袋里的星光。</p></div></div>
+<div class="line intro"><div class="steps"><b><i>1</i>找线索</b><span></span><b><i>2</i>移小伞</b><span></span><b><i>3</i>接动词</b><span></span><b><i>4</i>破魔咒</b><span></span><b><i>5</i>送心意</b></div><button id="start" class="primary">⚡ 开始闯关</button></div></div>
+<div id="play" hidden><div id="hud" class="line"><span id="stage"></span><div class="meter" id="hp" role="img"></div><span id="clock"></span><button id="pause">Ⅱ 暂停</button></div>
+<div class="scene" id="arena" aria-label="下雨了，老师和一名小女孩共撑一把伞"><div id="field"></div></div>
+<div id="deck"><h2 id="ask"></h2><div id="sentence" hidden></div><div id="choices" class="row"></div><div id="note" role="status" aria-live="polite"></div></div></div>
+<div id="end" hidden><h2><svg width="38" height="43" style="vertical-align:middle" viewBox="0 0 50 58"><path d="M25 1Q33 13 43 26A21 21 0 1 1 7 26Z" fill="#ac84ff" stroke="#eadfff" stroke-width="2"/><g fill="#2b1e44"><circle cx="17" cy="34" r="3"/><circle cx="33" cy="34" r="3"/></g><path d="M20 41q5 7 10 0" fill="none" stroke="#311949" stroke-width="3"/><ellipse cx="19" cy="22" rx="4" ry="6" fill="white"/></svg> 星星都回来了！</h2><div id="gem">💎 获得一颗文字魔法宝石</div><div id="stats"></div><div id="post"><div class="scene"></div><p id="writing"></p></div><div class="row"><button class="soft" id="back">回首页</button><button class="soft" id="save">保存感谢卡</button><button class="primary" id="again">再闯一次</button></div></div>
+<div class="hero" id="foe" aria-hidden="true"><svg viewBox="0 0 200 162"><defs><radialGradient id="ink" cx=".35" cy=".18" r=".8"><stop stop-color="#8be9ff"/><stop offset=".5" stop-color="#4672ce"/><stop offset="1" stop-color="#283367"/></radialGradient><linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#ffffa2"/><stop offset=".65" stop-color="#ffbb33"/><stop offset="1" stop-color="#f28118"/></linearGradient><g id="ear"><path d="M52 76Q12 38 7 68Q10 96 41 101Q26 84 38 84L52 88Z" fill="#7332bd" stroke="#331459" stroke-width="5"/><path d="M13 65Q28 57 42 76Q22 66 21 80Z" fill="#e8a1ff"/></g></defs>
+<g class="wing"><use href="#ear"/></g><g transform="translate(200) scale(-1 1)"><g class="wing"><use href="#ear"/></g></g>
+<g stroke="#2d194e" stroke-width="5" stroke-linejoin="round"><path fill="url(#ink)" d="M43 112C25 75 49 44 69 38Q81 32 67 15Q87 14 98 31Q115 26 115 7Q141 20 133 43C178 55 176 125 142 133Q155 150 139 152Q127 153 119 138Q98 145 82 139Q67 164 56 151Q50 145 59 132Q39 141 35 128C32 120 35 115 43 112Z"/><path fill="url(#gold)" d="M62 54Q33 57 34 20Q44 40 69 37Z M137 56Q165 52 164 19Q148 41 132 37Z"/></g><ellipse cx="99" cy="89" rx="52" ry="38" fill="#28154e"/><g class="eyes" fill="#fff6a5"><path d="M57 71L88 84Q63 111 57 71 M142 71L111 84Q136 111 142 71"/><g fill="#ffac44"><circle cx="73" cy="85" r="4"/><circle cx="127" cy="85" r="4"/></g></g><path d="M78 103Q101 114 122 100Q101 134 78 103" fill="#f45587"/><path d="M83 104L90 114L95 106M107 105L112 113L117 102" fill="white"/><path fill="#ffdc4f" d="M99 39L105 50L115 53L104 58L99 68L94 57L84 53L95 49Z"/><ellipse cx="72" cy="56" rx="9" ry="4" fill="#ecd2ff" transform="rotate(-28 72 56)"/><circle cx="19" cy="114" r="7" fill="#843dc8"/><circle cx="178" cy="128" r="6" fill="#712cbe"/></svg></div></section>
+<footer><span>二年级 · 老师的神奇口袋</span><button id="spell" type="button">✦ 听咒语</button><button id="timerMode">◷ 60 秒挑战</button></footer>
+<dialog id="dialog"><h2 id="dt"></h2><p id="dp"></p><div class="row"><button id="exit" class="soft">回首页</button><button id="resume" class="primary">继续挑战</button></div></dialog>
+<audio id="bg" src="../assets/1b698326ee0ff18e9a106d89.m4a" loop preload="auto"></audio><audio id="speaker"></audio>
+<script>
+const $=id=>document.getElementById(id),bg=$('bg'),sp=$('speaker'),sounds=['../assets/3107c15cb305e8044d044601.m4a','../assets/78424d630b46a393771e64a1.m4a'],speech={"spell": "../assets/33ea87a28156b8882e5a58f9.m4a", "try4": "../assets/bb1d6e7d6bcb500f58b3cd78.m4a", "time": "../assets/3a1c30ccdeaca46cc7484ffa.m4a", "try3": "../assets/337e9a1271ec4a7713872686.m4a", "try4Mix": "../assets/1013ca9efd6751e3fd8ebe7f.m4a", "try2": "../assets/998741a3719c7383cd7a7ba6.m4a", "combo": "../assets/67a96de239f3bfb68cfb4a71.m4a", "win2Mix": "../assets/affe6a3b41256e6cb372da93.m4a", "try1": "../assets/89f7c34fd1d46aa4574abe2c.m4a", "win2": "../assets/1b8adc5d9320b04daf12d443.m4a", "win3": "../assets/4301fbd2915c67e0d08cc162.m4a", "win1": "../assets/7bdf763734d3851d5943d45d.m4a", "win4": "../assets/a96248e9b01bf359264bb746.m4a", "win4Mix": "../assets/7de1b271c3877481a50e5039.m4a", "alert": "../assets/1bc634eff8b6106df3a5a15c.m4a", "boss": "../assets/6881534483ecd265c0670024.m4a", "try2Mix": "../assets/47dbcffbcf979c0fb199362c.m4a", "comboMix": "../assets/477cb70b29f0386f21e82939.m4a", "win1Mix": "../assets/eef660ad0cabfeced14fa255.m4a", "doneMix": "../assets/97fb28582d3b82a7444e3ec8.m4a", "hello": "../assets/b2a69dc865dce8fdc31260c6.m4a", "win3Mix": "../assets/2c54ff3b41c36123d5d4e3b6.m4a", "bossMix": "../assets/8b1ef73126a043e24809803b.m4a", "done": "../assets/b2d14b77c066cdb58feea7a4.m4a", "try1Mix": "../assets/278d13043a1aa1ba47b1f6b3.m4a", "try3Mix": "../assets/34fa13560bb3c056227595ac.m4a", "open": "../assets/c158e1d5d9ab676fbba2840d.m4a"}
+const pick=a=>a[Math.floor(Math.random()*a.length)],shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let music=true,voice=true,timed=true,playing=false,paused=false,locked=false,stage=0,hero=-1,who,parts,wrongPos,detail,reason,sec,miss,advance,doneAt,pressed,mode='home',queue=[]
+const foe=$('foe'),buttons=$('choices'),line=$('sentence'),field=$('field')
+function page(v){mode=v;for(let k of ['home','play','end'])$(k).hidden=k!==v;$('timerMode').hidden=v!=='home';foe.hidden=v==='end';foe.className=v==='home'?'hero':'';$(v==='home'?'poster':'arena').append(foe)}
+function audioState(){
+ $('music').textContent=music?'♫ 音乐':'♫ 关';$('voice').textContent=voice?'原声 ✓':'原声 关'
+ $('music').setAttribute('aria-pressed',music);$('voice').setAttribute('aria-pressed',voice)
+ bg.volume=sp.paused?.32:.15
+ if(!music||(!playing&&sp.paused)||paused||document.hidden)bg.pause();else if(bg.paused)bg.play().catch(()=>{})
+}
+let heard=false,kind='',streak=0,waitVoice=false,winList=[],retryList=[],bossAfter=false,playCount=0
+function welcoming(){return !sp.paused&&['hello','open','alert','spell','boss'].includes(kind)}
+function updateVoice(){
+ let on=welcoming()
+ $('teacher').classList.toggle('talking',!sp.paused&&voice)
+ $('greet').textContent=on?'▶ 跳过语音':heard?'▶ 再听欢迎词':'▶ 听欢迎词'
+ $('teacher').disabled=locked||paused
+ $('spell').disabled=locked||paused
+ audioState()
+}
+function talk(key){
+ sp.pause();kind=key
+ if(!key){updateVoice();return}
+ sp.src=key==='positive'?sounds[1]:key==='negative'?sounds[0]:speech[key]
+ sp.volume=.92;sp.play().catch(()=>{if(sp.paused)updateVoice()});updateVoice()
+}
+function greet(){
+ if(locked||paused)return
+ if(welcoming()){talk('');return}
+ voice=true;heard=true;talk('hello')
+}
+$('teacher').onclick=greet
+$('spell').onclick=()=>{if(kind==='spell'&&!sp.paused){talk('');return}voice=true;talk('spell')}
+sp.onplay=sp.onended=sp.onpause=sp.onerror=updateVoice
+function say(ok){
+ streak=ok?streak+1:0
+ let k
+ if(!ok){
+  if(!retryList.length)retryList=shuffle(['try1','try2','try3','try4'])
+  k=retryList.pop()
+ }else if(stage===5)k='done'
+ else if(streak===3){k='combo';note('三连击！魔力升级！','ok')}
+ else if(stage===4)k='boss'
+ else{
+  if(!winList.length)winList=shuffle(['win1','win2','win3','win4'])
+  k=winList.pop()
+ }
+ bossAfter=voice&&stage===4&&ok&&k==='combo'
+ talk(voice?k+(music?'Mix':''):music?ok?'positive':'negative':'')
+}
+$('music').onclick=()=>{music=!music;audioState()}
+$('voice').onclick=()=>{voice=!voice;if(!voice){sp.pause();bossAfter=false}updateVoice()}
+$('timerMode').onclick=()=>{timed=!timed;$('timerMode').textContent=timed?'◷ 60 秒挑战':'∞ 慢慢练'}
+function note(str,c=''){$('note').className=c;$('note').textContent=str}
+function control(text,fn,host=buttons,cls='answer'){
+ let b=document.createElement('button');b.className=cls;b.textContent=text;host.append(b)
+ b.onclick=()=>{if(!locked&&!paused&&playing){if(welcoming())talk('');fn(b)}};return b
+}
+function light(target,win){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ let rect=target.getBoundingClientRect(),end=foe.getBoundingClientRect(),x=end.left+end.width/2,y=end.top+end.height*.5
+ function star(x,y,paths,ms,wait=0){let e=document.createElement('b');e.className='spark';e.textContent='✦';document.body.append(e);e.style.left=(x-15)+'px';e.style.top=(y-15)+'px';let a=e.animate(paths,{duration:ms,delay:wait,fill:'both'});a.onfinish=()=>e.remove()}
+ let a=rect.left+rect.width/2,b=rect.top+rect.height/2
+ star(a,b,[{transform:'scale(.4)'},{transform:'translate('+(x-a)+'px,'+(y-b)+'px) rotate(220deg) scale(1.6)'}],280)
+ for(let j=0;j<(win?28:12);j++){let t=2*Math.PI*Math.random(),r=40+Math.random()*95;star(x,y,[{opacity:1,transform:'scale(1)'},{opacity:0,transform:'translate('+r*Math.cos(t)+'px,'+(r*Math.sin(t)+42)+'px) rotate(90deg) scale(.25)'}],490,270)}
+}
+function meter(){
+ $('hp').innerHTML=Array.from({length:5},(_,i)=>i<stage?'<i class="lit">★</i>':'<i>☆</i>').join('')
+ $('hp').setAttribute('aria-label','已找回'+stage+'颗魔法星，共五颗')
+}
+function answer(ok,b,hint){
+ if(locked||paused||!playing)return
+ locked=true;$('teacher').disabled=true;pressed=b;pressed.classList.add(ok?'right':'wrong')
+ if(!ok)miss++
+ field.classList.add('frozen')
+ note(ok?['第一颗星回来啦！','小黄伞挡住了雨！','动词让画面动起来了！','你找到了老师的心意！','五颗星集齐啦！'][stage]:hint,ok?'ok':'bad')
+ if(ok){light(b,stage===4);foe.className=stage===4?'gone':'bonk';stage++;meter()}
+ say(ok);advance=ok;doneAt=performance.now()+(stage===5?950:voice?850:music?1450:1000)
+}
+function clock(){$('clock').textContent=timed?Math.ceil(Math.max(0,sec))+' 秒':'∞ 练习'}
+function begin(){
+ if(!queue.length){queue=shuffle([0,1,2]);if(queue.at(-1)===hero)queue.reverse()}
+ hero=queue.pop();who=pick(evidence.filter(x=>x!==previous));previous=who
+ if(!verbBag.length)verbBag=shuffle(drops);hand=verbBag.pop();reason=''
+ actionLine=['您把伞往我头顶移了移，帮我挡住了雨。','您把伞让给我，自己的肩膀却湿了。','您看见我没带伞，就招手叫我一起走。'][evidence.indexOf(who)]
+ last=performance.now();sec=60;miss=stage=streak=0;paused=locked=bossAfter=false;playing=true;bg.currentTime=0;page('play');clock();draw()
+ if(voice){let key=heard?(playCount%2?'alert':'spell'):'open';heard=true;talk(key)}else talk('')
+ playCount++;updateVoice()
+}
+const clues=[
+ ['老师的魔法口袋藏在哪里？','口袋',0,'看看老师衣服上的金星。'],
+ ['雨点打在什么上面，女孩才没淋湿？','雨伞',1,'找一找头顶上黄色的东西。'],
+ ['小女孩背着什么来上学？','书包',2,'留意她肩上的绿色背带。']
+]
+const things=[['星星口袋',53,84],['小黄伞',86,14],['绿色书包',94,65]]
+const drops=[
+ ['老师轻轻＿＿开了小黄伞。','撑','收','踢','为了挡雨，伞要打开。'],
+ ['老师把伞往我这边＿＿了＿＿。','挪','跑','跳','把伞移动一点点，可以用哪个字？'],
+ ['一颗雨珠从伞边＿＿下来。','滴','走','站','想想水珠是怎么落下来的。'],
+ ['我伸出小手，＿＿住了一滴雨。','接','跑','吹','用手心把雨滴留住。']
+]
+const evidence=[
+ ['哪句话最能看出老师在照顾我？','她把伞往我头顶移了移。','她的红衣上绣着金凤凰。','她的口袋上绣着一颗星。','找一找老师为我做了什么。'],
+ ['哪一处细节能说明伞偏向了我？','我的书包没湿，老师的肩膀却湿了。','校园里有红色的花。','我的书包是绿色的。','看看谁在伞下，谁的肩膀露在外面。'],
+ ['哪句话能接在「老师见我没带伞」后面？','她招招手，让我一起走。','雨点落在树叶上。','校门口的花开了。','找一找老师接下来做的事。']
+]
+const endings=['她细心地照顾我','她总能发现我需要帮忙','她让我在雨天也觉得暖暖的']
+let route,chosen,hand,previous=-1,verbBag=[],actionLine
+function shower(host){
+ const r=document.createElement('div');r.className='shower';r.setAttribute('aria-hidden','true')
+ for(let i=0;i<30;i++){let d=document.createElement('i');d.style.left=(Math.random()*107)+'%';d.style.animationDuration=(.7+Math.random()*.85)+'s';d.style.animationDelay=(-Math.random()*2)+'s';d.style.opacity=.24+Math.random()*.57;r.append(d)}
+ host.prepend(r)
+}
+shower($('poster'));shower($('arena'))
+function draw(){
+ locked=false;foe.className='';$('arena').className='scene '+(['','lanes','falls','','boss'][stage]);meter()
+ $('stage').textContent=['① 找线索','② 移小伞','③ 接动词','④ 破魔咒','⑤ 送心意'][stage]
+ field.replaceChildren();field.className='';field.onpointermove=field.onpointerdown=field.onpointerup=field.onpointercancel=null
+ buttons.replaceChildren();buttons.className='row';line.replaceChildren();line.hidden=true
+ const q=$('ask')
+ function sentence(t){line.hidden=false;line.textContent=t}
+ if(stage===0){
+  q.textContent=clues[hero][0]
+  things.forEach(([name,x,y],i)=>{let b=control('',b=>answer(i===hero,b,clues[hero][3]),field,'target');b.style.left=x+'%';b.style.top=y+'%';b.setAttribute('aria-label',name)})
+  note('看看图，点一下正确的光圈。')
+ }else if(stage===1){
+  q.textContent='老师把伞偏向了谁？'
+  route=shuffle([['🌺','红花'],['👧🏻','背书包的我'],['🪴','小树苗']]);chosen=1
+  if(route[1][1]==='背书包的我')route.reverse(),[route[1],route[hero%2?2:0]]=[route[hero%2?2:0],route[1]]
+  let cells=route.map(([pic,name],i)=>{let b=control('',()=>move(i),field,'lane');b.style.left=(i*100/3)+'%';b.innerHTML='<span>'+pic+'</span>'+name;return b})
+  let umbrella=document.createElement('div');umbrella.id='parasol'
+  umbrella.innerHTML='<svg viewBox="0 0 200 90"><path d="M99 16V6" stroke="#ffe494" stroke-width="7" stroke-linecap="round"/><path d="M5 83 Q20 -12 138 20 Q181 34 195 83 Q174 63 150 82 Q124 63 100 82 Q73 63 50 82 Q29 63 5 83Z" fill="#ffbb2b" stroke="#fff1a0" stroke-width="5"/><path d="M50 78Q59 20 100 15Q139 20 150 78 Q124 61 100 79Q72 61 50 78" fill="#ffe65e"/><path d="M100 14V81" stroke="#fff5a0" stroke-width="3"/></svg>'
+  field.append(umbrella)
+  function move(i){if(locked||paused||!playing)return;chosen=Math.max(0,Math.min(2,i));umbrella.style.left=(chosen+.5)*100/3+'%';cells.forEach((b,j)=>{b.classList.toggle('sel',j===chosen);b.setAttribute('aria-pressed',j===chosen)})}
+  move(1)
+  function drag(e){let r=field.getBoundingClientRect();move(Math.floor(3*(e.clientX-r.left)/r.width))}
+  field.onpointerdown=e=>{if(locked||paused)return;field.setPointerCapture(e.pointerId);drag(e)}
+  field.onpointermove=e=>{if(field.hasPointerCapture(e.pointerId))drag(e)}
+  field.onpointerup=e=>{if(field.hasPointerCapture(e.pointerId))drag(e)}
+  control('◀',()=>move(chosen-1),buttons,'soft move').setAttribute('aria-label','伞往左移')
+  control('撑好伞！',b=>answer(route[chosen][1]==='背书包的我',b,'想想看，谁没带伞，正要回家呢？'),buttons,'answer win')
+  control('▶',()=>move(chosen+1),buttons,'soft move').setAttribute('aria-label','伞往右移')
+  note('拖动小黄伞，或点左右按钮，再按「撑好伞」。')
+ }else if(stage===2){
+  q.textContent='接住一滴动词雨！';sentence(hand[0])
+  shuffle(hand.slice(1,4)).forEach((w,i)=>{let b=control(w,b=>{
+    const ok=w===hand[1];if(ok)sentence(hand[0].replaceAll('＿＿',w))
+    answer(ok,b,hand[4])
+   },field,'fall');b.style.left=(4+i*33.33)+'%';b.style.animationDelay=(-1.5*i)+'s'})
+  note('点图里的水滴，让句子读起来通顺。')
+ }else if(stage===3){
+  q.textContent=who[0];buttons.classList.add('stack')
+  shuffle(who.slice(1,4)).forEach(t=>control(t,b=>answer(t===who[1],b,who[4])))
+  note('别让雨雾怪用无关的细节骗过你。')
+ }else{
+  q.textContent='把心里话写进感谢卡';sentence('老师，我喜欢您，因为……');buttons.classList.add('stack')
+  shuffle(endings).slice(0,2).forEach(t=>control(t.replaceAll('她','您'),b=>{reason=t.replaceAll('她','您');answer(true,b)}))
+  control('我想自己写',()=>{
+   buttons.replaceChildren();let input=document.createElement('input');input.maxLength=30;input.placeholder='因为……';input.setAttribute('aria-label','自己写理由');buttons.append(input)
+   function submit(b){let r=input.value.trim().replace(/^因为/,'').replace(/[。，！、,.!？?]+$/,'').trim();if(!r){note('写一写老师做了什么，或你的感受。');return}input.disabled=true;reason=r;answer(true,b)}
+   let send=control('送出心意',submit);control('返回',draw,buttons,'soft');input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)send.click()};input.focus();note('写给老师的悄悄话，只留在你的卡片上。')
+  },buttons,'soft')
+  note('选一句，或写自己的理由。没有唯一答案。')
+ }
+}
+document.addEventListener('keydown',e=>{if(!playing||paused||locked||stage!==1)return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();document.querySelectorAll('.move')[Number(e.key==='ArrowRight')].click()}})
+function finish(){
+ playing=false;locked=false;page('end');audioState()
+ $('stats').textContent=(miss===0?'五关全中 · ':'五关完成 · ')+(timed?'用时 '+Math.ceil(60-sec)+' 秒':'练习成功')+'　读一读感谢卡吧！'
+ $('writing').textContent='放学时，天空下起了雨。'+actionLine+'老师，我喜欢您，因为'+reason+(/[。！？]$/.test(reason)?'':'。')
+}
+let last=performance.now(),left=0
+setInterval(()=>{let t=performance.now(),dt=(t-last)/1000;last=t;if(!playing||paused)return
+ if(locked){
+  if(t>=doneAt&&(sp.paused||stage===5||t>doneAt+6200)){
+   locked=false;updateVoice()
+   if(advance){if(stage===5)finish();else{draw();if(bossAfter&&voice){bossAfter=false;talk('boss')}}}
+   else{field.classList.remove('frozen');pressed.classList.remove('wrong');note('再试一次！'+$('note').textContent,'bad')}
+  }
+ }else if(timed&&!welcoming()){sec=Math.max(0,sec-dt);clock();if(sec<=0)pause(true)}
+},80)
+function pause(expired=false){
+ if(!playing||paused)return
+ field.classList.add('frozen');paused=true;left=doneAt-performance.now();waitVoice=!expired&&!sp.paused;sp.pause();audioState();if(expired&&voice)talk('time');
+ $('dt').textContent=expired?'时间到！已经过了 '+stage+' 关':'休息一下'
+ $('dp').textContent=expired?'保留进度，接下来可以慢慢完成。':'雨雾怪也停下来了。准备好再出发！'
+ $('resume').textContent=expired?'继续练习':'继续闯关'
+ $('dialog').showModal()
+}
+$('dialog').oncancel=e=>e.preventDefault()
+$('resume').onclick=()=>{$('dialog').close();if(sec<=0){timed=false;sp.pause()}paused=false;if(!locked)field.classList.remove("frozen");if(waitVoice&&voice)sp.play().catch(()=>{});last=performance.now();doneAt=last+left;clock();updateVoice()}
+$('exit').onclick=()=>{$('dialog').close();home()}
+function home(){playing=paused=locked=false;sp.pause();updateVoice();page('home');$('timerMode').textContent=timed?'◷ 60 秒挑战':'∞ 慢慢练'}
+$('back').onclick=home;$('start').onclick=$('again').onclick=begin;$('pause').onclick=()=>pause()
+document.onvisibilitychange=()=>{if(document.hidden){if(playing)pause();sp.pause()}audioState()}
+window.onpagehide=()=>{sp.pause();bg.pause()}
+$('save').onclick=async()=>{
+ const cv=document.createElement('canvas'),c=cv.getContext('2d')
+ cv.width=1200;cv.height=1200
+ c.fillStyle='#fff8e5';c.fillRect(0,0,1200,1200)
+ c.fillStyle='#14394a';c.fillRect(0,0,1200,130)
+ const pic=new Image();pic.src=getComputedStyle($('poster')).backgroundImage.slice(5,-2)
+ await pic.decode()
+ c.drawImage(pic,0,130,1200,600)
+ c.drawImage(document.querySelector('.brand img'),32,15,100,100)
+ c.font='bold 48px sans-serif';c.fillStyle='#fff6d8';c.fillText('送给老师的感谢卡',165,83)
+ c.font='bold 32px sans-serif';c.fillStyle='#8fdfce';c.fillText('小作家教室  ·  二年级',850,80)
+ c.fillStyle='#154058';c.font='bold 41px sans-serif'
+ let row='',y=830
+ for(let ch of $('writing').textContent){
+  if(c.measureText(row+ch).width>1020&&!/[。，？！、…]/.test(ch)){c.fillText(row,65,y);row='';y+=68}
+  row+=ch
+ }
+ c.fillText(row,65,y)
+ c.font='bold 29px sans-serif';c.fillStyle='#327571';c.fillText('星星口袋保卫战   /   第 02 堂                                    暖心小作家  ★ ★ ★ ★ ★',65,1150)
+ let a=document.createElement('a');a.download='送给老师的感谢卡·雨中校园.png';a.href=cv.toDataURL('image/png');a.click()
+}
+
+home()
+</script></main></body></html>

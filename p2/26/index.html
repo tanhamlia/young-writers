@@ -1,0 +1,141 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>厨房里的小秘密 · 小作家教室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,var(--h),#101c36 82%);min-height:100svh;color:#fff8e5;font:700 18px/1.48 "PingFang SC","Microsoft YaHei",sans-serif;display:grid;place-items:center}main{width:min(96vw,960px);padding:12px 0 20px}header,.row,.id,.tools,.steps,.meter{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{margin:0 3px 12px}button,input,select{font:inherit}button{cursor:pointer;color:inherit;padding:8px 14px;background:#102d48;border:1px solid #ffffff66;border-radius:24px;transition:transform .13s}button:active{transform:scale(.96)}button:focus-visible{outline:3px solid #92ffdf}button:disabled{cursor:default}button:hover:not(:disabled){filter:brightness(1.1)}[hidden]{display:none!important}.id{line-height:1.25;text-align:left;padding:0 9px 0 0}.id img{width:54px;height:54px;object-fit:cover;border:2px solid #f9d888;border-radius:50%;background:white}.id small{display:block;color:#c6f1e8;font-size:13px;margin-top:4px;letter-spacing:.5px}#teacher img{width:76px;height:76px;border-width:3px}#teacher{border-radius:60px}#teacher.speaking img{box-shadow:0 0 22px #fff294}#teacher small{color:#ffda78}.tools{font-size:16px}section{overflow:hidden;border:3px solid #ffdf96;border-radius:28px;background:linear-gradient(145deg,var(--h),#0e223b);box-shadow:0 6px #a96839,0 20px 55px #0004}
+#scene{position:relative;background:#122942;overflow:hidden}canvas{width:100%;display:block}#scene canvas{max-height:48svh;object-fit:cover;object-position:50% 36%}#scene.first canvas{max-height:60svh}#title{position:absolute;bottom:0;width:100%;padding:8% 4% 3%;background:linear-gradient(transparent,#081730eb);text-shadow:0 2px 3px #0d1f39}h1,h2,p{margin:0}h1{font-size:clamp(32px,4.1vw,55px);line-height:1.23;color:#ffe482;text-shadow:0 4px #7c422a,0 6px 16px #0007}#title span{background:var(--h);font-size:16px;padding:5px 15px;border-radius:18px;border:1px solid #ffe594;display:inline-block;margin-bottom:8px}#title p{margin-top:8px}
+#intro{padding:20px 3%;display:flex;align-items:center;gap:24px}.steps{flex:1;justify-content:space-between;font-size:16px}.steps b{text-align:center}.steps i{background:#173049;color:#ffe087;display:block;border-radius:50%;font:800 18px/32px sans-serif;width:34px;margin:0 auto 5px;border:1px solid #c1e9dfaa}.steps b:first-child i{background:#ffdc71;color:#142844}.steps em{height:3px;flex:1;background:#c6ece348;margin-bottom:25px}
+.go,.option{border:2px solid #ffe297;box-shadow:0 5px #b17938;background:linear-gradient(#fff8bc,#ffc23f);color:#63330e;font-weight:900;border-radius:18px}.go{padding:14px 30px;font-size:23px}.option{font-size:19px;color:#1d3545;background:linear-gradient(white,#fff1c8);padding:10px 13px;border-radius:15px;min-height:48px}
+#hud{padding:10px 3%;font-size:17px}.meter{gap:5px;width:30%}.meter i{height:11px;flex:1;background:#051b3588;border-radius:12px}.meter .on{background:#ffdc72;box-shadow:0 0 9px #ffeb7d}#clock{white-space:nowrap;color:#ffde7b}#tip{position:absolute;right:4%;bottom:5%;background:#8b2339;border:2px solid #ffe092;color:#ffffc8;font-size:16px;padding:5px 12px}
+#deck{text-align:center;padding:14px 3% 18px}#deck h2,#end h2{font-size:clamp(20px,2.6vw,27px)}#sample{color:#ffe28c;margin:8px auto;white-space:pre-line}#choices{display:flex;gap:12px;align-items:stretch;justify-content:center;flex-wrap:wrap;margin:12px auto 0;max-width:800px}#choices.list{display:grid;grid-template-columns:1fr;max-width:630px}#choices.grid{display:grid;grid-template-columns:1fr 1fr 1fr;max-width:660px}#choices.pairs{display:grid;grid-template-columns:1fr 1fr;max-width:545px}.pairs .option:nth-child(odd){background:#cdecff}.grid .option,.pairs .option{padding:9px 4px}.pick{outline:4px solid #65e7fa;transform:translateY(-4px)}.option.good,#choices .good{background:#95f7c2;color:#13482c;box-shadow:0 4px #188a6b}.option.bad,#choices .bad{background:#ffbea8;animation:shake .32s}.used{opacity:.45}#note{min-height:26px;margin:15px auto 0;color:#abeade;font-size:17px}#note.fail{color:#ffd2b1}#note.ok{color:#ffde76}footer{text-align:center;padding:19px 3px 0;font-size:15px;color:#c4e3e5}footer button{font-size:15px;border:none;background:none;color:#ffdf92;text-decoration:underline;padding:2px 8px}dialog{max-width:min(92vw,430px);background:#16374d;color:white;text-align:center;padding:22px;border:3px solid #ffe08f;border-radius:24px}dialog::backdrop{background:#030e20ac}dialog p{margin:12px 0 18px}input{background:#fff7dd;border:none;border-radius:14px;width:100%;padding:12px;color:#203548}#end{text-align:center;padding:18px 4% 26px}#end h2{color:#ffdb7f}#end .row{justify-content:center;flex-wrap:wrap}figure{background:#fff9e8;border-radius:18px;color:#153757;text-align:left;padding:10px;max-width:600px;margin:14px auto 22px;box-shadow:0 5px #c98848}figure canvas{border-radius:11px}figcaption{padding:12px;font-size:20px;line-height:1.7;overflow-wrap:anywhere}#stats{font-size:15px}.spark{position:fixed;pointer-events:none;font-size:25px;z-index:9;color:#ffdb57;text-shadow:0 0 7px #fff}.mark{display:inline-block;color:#ffdf8b;margin-right:6px}
+@keyframes shake{25%,75%{translate:-4px}50%{translate:4px}}@keyframes bob{50%{translate:0 -5px}}.bob{animation:bob 1.8s infinite ease-in-out}.ticket{border-style:dashed}.orb{border-radius:60px;background:radial-gradient(ellipse at 30% 10%,#fff,#b9edff);min-width:25%}#trail{position:absolute;bottom:4%;left:3%;width:68%;display:flex;align-items:center;gap:5px;padding:5px 9px;background:#10243ac9;border-radius:28px;pointer-events:none}#trail i{flex:1;height:5px;background:#ffffff58;border-radius:8px}#trail .fill{background:#ffdf7e}#trail span{font-size:24px;line-height:1.3}#choices .scan{background:#95f5d4;outline:3px solid #fff}#choices .wide{grid-column:1/-1}.option:disabled{cursor:default}
+@media(max-width:740px){main{width:96vw}header{gap:3px;display:grid;grid-template-columns:1fr auto}.id{font-size:15px;gap:5px}.id small{font-size:10px}.id img{width:36px;height:36px}#teacher{grid-area:1/2/3/3;padding-right:6px}#teacher img{width:clamp(52px,16vw,70px);height:clamp(52px,16vw,70px)}.tools{gap:6px;font-size:13px}.tools button{padding:4px 9px}section{border-radius:21px}#title{position:relative;background:linear-gradient(0deg,#10263f 75%,transparent);margin-top:-6%;padding:9% 5% 3%}#title span{font-size:13px}#title p{font-size:16px}#intro{display:block;padding:14px 5% 21px}#start{width:100%;margin-top:15px}.steps{gap:5px;font-size:14px}.steps i{width:29px;line-height:27px;font-size:16px}.go{font-size:20px;padding:11px 14px}.option{font-size:17px;padding:9px;min-height:44px}#tip{font-size:13px;padding:4px 9px}#hud{font-size:15px;gap:6px}#hud button{padding:5px 9px}.meter{width:23%;gap:3px}#deck{padding:13px 3% 16px}#choices,#choices.grid,#choices.pairs{gap:10px}#sample{font-size:17px}#note{font-size:15px}#trail span{font-size:20px}#end .row{gap:6px}#end button{padding:9px;font-size:16px}figcaption{font-size:17px}footer{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#scene canvas,#scene.first canvas{max-height:none}#choices.list{gap:10px}#sample{overflow-wrap:anywhere}
+@media(min-width:741px){section.play,#scene.first{display:grid;grid-template-columns:53% 47%;align-items:center}#scene.first{background:transparent}#title{position:relative;padding:7%;background:none}#title p{font-size:21px}#hud{grid-column:1/-1}section.play{padding-bottom:12px}section.play #scene{border-radius:0 19px 19px 0}#deck{padding:12px 5%}#end canvas{max-height:43vh;object-fit:contain}#end figure{margin:8px auto 14px}}
+@media(max-width:740px){.play #scene canvas{max-height:33svh;object-fit:contain}.play #scene{background:#10233b}#trail{bottom:1%;padding:1px 6px}#tip{bottom:1%}#deck{padding-top:7px}}
+</style><body style="--h:#255953"><main>
+<header><div class="id"><img id="logo" src="../assets/c8b61f916925d6a1cefbf2b4.png" alt=""><div>小作家教室<small>YOUNG WRITERS</small></div></div><div class="tools"><button id="music">♫ 音乐</button><button id="voice">原声 ✓</button></div><button class="id" id="teacher"><img src="../assets/9197974a62968fe67b3ac722.jpg" alt=""><div>陈含黎老师<small id="hear">▶ 听开场</small></div></button></header><nav style="display:flex;justify-content:space-between;align-items:center;padding:3px 6px 8px;font:bold 15px system-ui"><a style="color:inherit;text-decoration:underline" href="../#lesson26">‹ 全年 47 堂</a><span>第 26 堂 · 厨房里的小秘密</span></nav>
+<section><div id="hud" class="row" hidden><span id="stage"></span><div class="meter" id="meter"></div><span id="clock"></span><button id="pause">Ⅱ 暂停</button></div>
+<div id="scene" class="first"><canvas id="art" aria-label="厨房里的小秘密"></canvas><div id="title"><span>文字魔法学院 · 第 26 堂</span><h1>厨房里的小秘密</h1><p>听厨房里的声音，发现藏在饭菜里的爱。</p></div><button id="tip" hidden>陈老师提示</button><div id="trail" hidden></div></div>
+<div id="intro"><div class="steps" id="steps"></div><button id="start" class="go">⚡ 开始闯关</button></div>
+<div id="deck" hidden><h2 id="ask"></h2><div id="sample"></div><div id="choices"></div><p id="note" role="status"></p></div>
+<div id="end" hidden><h2>★ 小作家通关啦！</h2><p id="stats"></p><figure><canvas id="pic"></canvas><figcaption id="writing"></figcaption></figure><div class="row"><button id="back">回首页</button><button id="save">保存作品</button><button class="go" id="again">再玩一次</button></div></div>
+</section><footer>二年级 · 第 26 堂 <button id="timer">◷ 60 秒挑战</button><span id="progress"></span></footer>
+<dialog id="modal"><h2 id="paused"></h2><p id="reason"></p><div class="row"><button id="exit">回首页</button><button class="go" id="resume">继续</button></div></dialog></main>
+<audio id="bg" loop src="../assets/14b656b9ac7173c30113827f.mp3" preload="auto"></audio><audio id="sp"></audio><audio id="yes" src="../assets/78424d630b46a393771e64a1.m4a"></audio><audio id="no" src="../assets/3107c15cb305e8044d044601.m4a"></audio>
+<script>
+const D={"n": 26, "icon": "🍳", "title": "厨房里的小秘密", "rect": [704, 3, 695, 368], "kind": 1, "task": "当帮厨", "pairs": [["锅铲", "翻面"], ["汤勺", "舀汤"], ["筷子", "夹菜"]], "qa": [["爸爸在锅边做什么？", "煎鸡蛋", "剥橘子", "包饺子"], ["哪件小事最能看出爸爸照顾我？", "他把最好看的煎蛋留给我。", "他穿着围裙。", "厨房里有一口锅。"]], "parts": ["锅里滋啦一响，", "爸爸用锅铲", "把煎蛋放到我碗里。"], "stem": "蛋边脆脆的，", "ends": ["我的心里暖暖的。", "我笑着说：“谢谢爸爸！”"]},speech=["../assets/6971e5df90d704918b2e18cb.m4a", "../assets/1b644b12434c484ab00a46b1.m4a", "../assets/9fdfd8afa05111dd2fe8ace1.m4a", "../assets/3a76ecb950e68c123bc2a52b.m4a", "../assets/3f8fac70c75c07ebfd22cd7a.m4a", "../assets/9eb5434c7ec2a5dfd88dafa3.m4a", "../assets/7bdf763734d3851d5943d45d.m4a", "../assets/1b8adc5d9320b04daf12d443.m4a", "../assets/89f7c34fd1d46aa4574abe2c.m4a", "../assets/998741a3719c7383cd7a7ba6.m4a"],sheet=new Image(),$=id=>document.getElementById(id),bg=$('bg'),sp=$('sp'),art=$('art'),box=$('choices')
+sheet.onload=()=>{let [x,y,w,h]=D.rect;for(let c of [art,$('pic')]){c.width=w;c.height=h;c.getContext('2d').drawImage(sheet,x,y,w,h,0,0,w,h)}}
+sheet.src='../assets/6baef014a4752d84ac0dbb59.png'
+const names=[D.task,'找线索','破魔咒',D.n===33?'排四格':'拼句子',D.n===47?'取名字':'写结尾'],section=document.querySelector('section'),modal=$('modal')
+let level=-1,locked=false,music=true,voice=true,timed=true,left=60,spent=0,combo=0,goal=0,hint='',count=0,job,clip,active=false,paused=false
+const shuffle=a=>{let b=a.slice();for(let i=b.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function play(a){a.play().catch(()=>{})}
+function mix(){bg.volume=active?.06:.21;$('teacher').classList.toggle('speaking',active);if(music&&!paused&&level>=0){if(bg.paused)play(bg)}else bg.pause()}
+function say(i){sp.pause();clip=i;active=voice&&i!=null;mix();if(active){sp.src=speech[i];sp.play().catch(()=>{if(clip===i)quiet()})}}
+function quiet(){active=false;mix()}
+sp.onended=quiet;sp.onerror=quiet
+function tone(ok){for(const id of ['yes','no'])$(id).pause();if(music){let a=$(ok?'yes':'no');a.currentTime=0;a.volume=.45;play(a)}}
+function info(s,c=''){$('note').textContent=s;$('note').className=c}
+function praise(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return
+for(let i=0;i<12;i++){let s=document.createElement('span');s.className='spark';s.textContent=i%3?'★':D.icon;s.style.cssText='left:50%;top:52%';document.body.append(s);s.animate([{transform:'scale(.2)'},{transform:'translate('+(Math.random()-.5)*78+'vw,'+(Math.random()-.6)*75+'vh) rotate(160deg)',opacity:0}],{duration:950,easing:'ease-out'}).onfinish=()=>s.remove()}}
+function later(f,ms){locked=true;clearTimeout(job);let waited=0;function tick(){if(paused||((clip===2||clip===3||clip>=6)&&active&&!sp.paused&&(waited+=160)<8000)){job=setTimeout(tick,160);return}locked=false;f()}job=setTimeout(tick,ms)}
+function answer(b,ok,next,complete=false,msg=''){
+ b.classList.add(ok?'good':'bad');tone(ok);combo=ok?combo+1:0
+ let special=level===1,idx=ok?(complete?(special?2:6+level%2):null):(special?3:8+level%2)
+ say(idx);info(msg||(ok?'太棒了！连中 '+combo+' 次！':'再试一试！'+hint),ok?'ok':'fail')
+ if(complete&&ok)praise()
+ later(()=>{b.classList.remove('bad');next()},voice&&idx!=null?(special?2550:1550):ok?460:950)
+}
+function btn(s,f,c=''){let b=document.createElement('button');b.textContent=s;b.className='option '+c;b.onclick=()=>{if(!locked&&!paused)f(b)};box.append(b);return b}
+function show(q,s='',c=''){box.replaceChildren();box.className=c;$('ask').textContent=q;$('sample').textContent=s;info('点陈老师，可以听提示。')}
+function advance(){level++;render();window.scrollTo(0,0)}
+function match(){
+ let picked=null,P=D.pairs,flip=D.kind===1
+ show(flip?'翻开两张能配对的卡':'先选左边，再找右边的搭档','已配好 0 / 3',flip?'grid':'pairs')
+ hint='例如，'+P[0].join('配')+'。'
+ let L=shuffle(P.map(p=>p[0])),R=shuffle(P.map(p=>p[1])),arr=flip?shuffle(L.concat(R)):L.flatMap((x,i)=>[x,R[i]])
+ function unpick(b){b.classList.remove('pick');if(flip)b.textContent='✦ '+(arr.indexOf(b.word)+1)}
+ arr.forEach((w,i)=>{let b=btn(flip?'✦ '+(i+1):w,b=>{
+ if(picked===b){unpick(b);picked=null;info('换一张试试！');return}
+ if(!flip&&i%2===1&&!picked){info('先点一张蓝色卡片。');return}
+ if(!picked||(!flip&&i%2===0)){if(picked)unpick(picked);picked=b;b.classList.add('pick');b.textContent=w;info('「'+w+'」和谁是一对？');return}
+ b.textContent=w;let a=picked,ok=P.some(p=>p.includes(a.word)&&p.includes(w));picked=null
+ if(ok){a.disabled=b.disabled=true;a.className='option good';count++;$('sample').textContent='已配好 '+count+' / 3';let p=P.find(p=>![...box.children].find(k=>k.word===p[0]).disabled);if(p)hint='找一找，'+p[0]+'配什么？'}
+ answer(b,ok,()=>{if(!ok){unpick(a);unpick(b)}else if(count===3)advance()},count===3,ok?'配对成功！':'这两张不搭，再试一试。')
+ },'ticket');b.word=w})
+}
+function hunt(){
+ let P=D.pairs,i=order[count],p=P[i],reverse=D.kind===4,test=D.kind===3
+ let other=P[(i+1)%3],yes=count===0?first:count===1?!first:Math.random()<.5
+ let target=p[reverse?0:1],clue=p[reverse?1:0]
+ show(test?'这两个词配得对吗？':reverse?'沿脚印找主人':D.kind===5?'戳破搭配正确的泡泡':'接住正确的搭档', (count+1)+' / 3　'+clue+'  →  '+(test?(yes?target:other[1]):'？'))
+ hint='试着把「'+clue+'」和「'+target+'」连起来读。'
+ let options=test?['✓ 配得对','× 不搭']:shuffle(P.map(z=>z[reverse?0:1]))
+ options.forEach((s,j)=>{let ok=test?(j===0)===yes:s===target;let b=btn((reverse?'🐾 ':'')+s,b=>answer(b,ok,()=>{if(ok){if(++count===3)advance();else hunt()}},ok&&count===2,ok?'✓ '+p.join('  →  '):''),test?'':D.kind===5?'orb bob':reverse?'ticket':'bob');b.style.animationDelay=-.45*j+'s'})
+}
+let first,order
+function quiz(){
+ const [q,a,...bad]=D.qa[level-1],elim=level===2&&D.n%3===0,judge=level===2&&D.n%3===1,offer=first?a:bad[0]
+ show(q,elim?'点掉两个不合适的答案。':judge?'小凤凰选了「'+offer+'」 你同意吗？':'','list')
+ hint='想想「'+a.slice(0,Math.max(1,Math.floor(a.length/2)))+'…」。'
+ if(judge){['我同意','我要改一改'].forEach((s,i)=>btn(s,b=>{if((i===0)===first)answer(b,true,()=>first?advance():choose(),true,first?'答对啦！':'发现问题啦！选出正确答案吧。');else answer(b,false,()=>{})}));return}
+ function choose(){show(q,'','list');shuffle([a,...bad]).forEach(s=>btn(s,b=>answer(b,s===a,()=>{if(s===a)advance()},s===a)))}
+ if(!elim)return choose()
+ shuffle([a,...bad]).forEach(s=>btn(s,b=>{if(s===a)return answer(b,false,()=>{},false,'这句要留下！再读一读。')
+ b.disabled=true;b.style.textDecoration='line-through';++count;answer(b,true,()=>{if(count===2)advance()},count===2,count===2?'留下「'+a+'」':'找出一个了！再找一个。')}))
+}
+function arrange(){
+ show('按顺序点一点，拼成一段话','从第一句开始。','list')
+ let parts=shuffle(D.parts);if(parts.join('')===D.parts.join(''))parts.reverse()
+ const clue=()=>hint='下一段从「'+D.parts[count].slice(0,2)+'」开始。';clue()
+ parts.forEach(s=>btn(s,b=>{if(s!==D.parts[count])return answer(b,false,()=>{})
+ b.disabled=true;b.classList.add('used');count++;$('sample').textContent=D.parts.slice(0,count).join('');let done=count===parts.length;if(!done)clue()
+ answer(b,true,()=>{if(done)advance()},done,done?'读起来真通顺！':'接对了！再接下一段。')},'ticket'))
+}
+const stem=D.stem.endsWith('@')?D.stem.slice(0,-1)+D.parts.join(''):D.parts.join('')+D.stem
+function write(){
+ show(D.n===47?'给作品取个名字':'选个结尾，或自己接着写',stem+'____','list');hint='读一读上面的话，选你喜欢的写法。'
+ D.ends.forEach(s=>btn(s,()=>finish(s)))
+ let input=document.createElement('input');input.placeholder=D.n===47?'我想的题目':'我自己的结尾（最多 22 字）';input.maxLength=22;box.append(input)
+ let submit=btn('✨ 收进作品集',()=>{let s=input.value.trim();if(!s){info('先写几个字，或选上面的句子。');input.focus();return}
+ finish(D.n===47?'《'+s.replace(/[《》。，！]/g,'')+'》。':s+(/[。？！…！”!?]$/.test(s)?'':'。'))});input.onkeydown=e=>{if(!e.isComposing&&e.key==='Enter')submit.click()}
+ info('两种写法都可以，读给大家听吧！');say(4)
+}
+function render(){
+ let game=level>=0&&level<5
+ section.classList.toggle('play',game);$('scene').hidden=level===5;$('scene').className=level<0?'first':''
+ for(let k of ['hud','deck','trail','tip'])$(k).hidden=!game
+ $('title').hidden=$('intro').hidden=level>=0;$('end').hidden=level!==5;$('timer').hidden=level>=0
+ $('hear').textContent=level<0?'▶ 听开场':game?'▶ 听提示':'▶ 听祝贺'
+ $('progress').textContent=game?'已过 '+level+' 关':level===5?'★ 五关全过':''
+ if(!game)return
+ clock();count=0;$('stage').textContent=(level+1)+' · '+names[level];$('meter').innerHTML='<i class="on"></i>'.repeat(level+1)+'<i></i>'.repeat(4-level)
+ $('trail').innerHTML='<i class="fill"></i>'.repeat(level)+'<span>'+D.icon+'</span>'+'<i></i>'.repeat(4-level)+'🏁'
+ if(!level){if(D.kind<2)match();else hunt()}else if(level<3)quiz();else if(level===3)arrange();else write()
+}
+function finish(s){window.scrollTo(0,0);level=5;render();$('writing').textContent=stem+s;$('stats').textContent='第 '+D.n+' 堂 · '+D.title+'　★ × 5';tone(true);say(5);praise();try{localStorage.setItem('yw2-'+D.n,'done')}catch{}}
+function reset(start){
+ clearTimeout(job);locked=paused=false;level=start?0:-1;combo=spent=0;left=60;first=Math.random()<.5;order=shuffle([0,1,2]);render();clock();say(start?0:null);window.scrollTo(0,0)
+}
+function clock(){$('clock').textContent=level===4?'自由写':timed&&left>0?left+' 秒':'练习'}
+function pause(timeout){paused=true;mix();sp.pause();$('yes').pause();$('no').pause();$('paused').textContent=timeout?'时间到，休息一下！':'已暂停';$('reason').textContent=timeout?'过了 '+level+' 关。继续练习就能完成作品。':'你的进度还在。';modal.showModal()}
+setInterval(()=>{if(level>=0&&level<4&&!paused&&!locked&&!active&&timed&&left>0){left--;clock();if(!left)pause(true)}else clock()},1000)
+$('pause').onclick=()=>pause(false);modal.oncancel=e=>{e.preventDefault();$('resume').click()}
+$('resume').onclick=()=>{modal.close();paused=false;mix();if(active)play(sp)}
+$('exit').onclick=()=>{modal.close();reset(false)}
+$('back').onclick=()=>reset(false);$('again').onclick=$('start').onclick=()=>reset(true)
+$('voice').onclick=()=>{voice=!voice;$('voice').textContent='原声 '+(voice?'✓':'关');if(!voice)say(null);else $('teacher').click()}
+$('music').onclick=()=>{music=!music;$('music').textContent='♫ 音乐'+(music?'':' 关');if(!music){$('yes').pause();$('no').pause()}mix()}
+$('teacher').onclick=$('tip').onclick=()=>{if(locked)return;if(level>=0&&level<5)info(hint);say(level<0?0:level===5?5:level===4?4:level===0?1:level===3?null:1)}
+$('timer').onclick=()=>{timed=!timed;$('timer').textContent=timed?'◷ 60 秒挑战':'不限时练习'}
+$('save').onclick=()=>{
+ let c=document.createElement('canvas'),g=c.getContext('2d'),h=Math.round(820*art.height/art.width);c.width=900;c.height=h+430
+ g.fillStyle='#fff7dd';g.fillRect(0,0,c.width,c.height);g.drawImage($('logo'),36,15,80,80);g.fillStyle='#153757';g.font='bold 32px sans-serif';g.fillText('小作家教室   /   '+D.title,135,68);g.drawImage(art,40,110,820,h)
+ g.font='32px sans-serif';let line='',y=h+173;for(let t of $('writing').textContent){if(g.measureText(line+t).width>800){g.fillText(line,45,y);y+=52;line=''}line+=t}g.fillText(line,45,y)
+ let a=document.createElement('a');a.download=D.title+'·我的作品.png';a.href=c.toDataURL();a.click()
+}
+$('steps').innerHTML=names.map((n,i)=>'<b><i>'+(i+1)+'</i>'+n+'</b>').join('<em></em>')
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&level>=0&&level<5&&!paused)pause(false)})
+reset(false)
+
+</script></body></html>
